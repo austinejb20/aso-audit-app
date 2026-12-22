@@ -1,0 +1,11 @@
+export const METADATA_LIMITS = {
+  TITLE_MAX: 30,
+  SUBTITLE_MAX: 30,
+  KEYWORD_FIELD_MAX: 100,
+} as const;
+
+export const MAX_COMPETITORS = 4;
+
+export const MAX_REVIEWS_FOR_ANALYSIS = 20;
+
+export const MAX_SCREENSHOTS_FOR_ANALYSIS = 8;
